@@ -1,0 +1,6 @@
+@MinimalApi10V_HostAddress = http://localhost:5080
+
+GET {{MinimalApi10V_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
